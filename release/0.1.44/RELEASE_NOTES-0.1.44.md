@@ -1,7 +1,7 @@
 # 巡光桌面 0.1.44 更新说明
 
 - 版本：0.1.44（versionCode 144），包名 `com.xgzm.launcher`
-- APK：`巡光桌面-0.1.44.apk`（1,091,203 字节，MD5 `6DA32EA32A2870CB8C6C49C49BFE27DB`）
+- APK：本地 `巡光桌面-0.1.44.apk`（1,091,203 字节，MD5 `6DA32EA32A2870CB8C6C49C49BFE27DB`）；GitHub Release 附件名 `XunGuangDesk-0.1.44.apk`（同一文件）
 - 源码：仅本地保留（`D:\AI 源码\XunGuangDesk`），按长期约定不上传源码 ZIP
 
 这是 GitHub 发行版从 0.1.34 恢复发布后的第一个版本：Release 标签由错挂的 `v0.1.39` 纠正为 `v0.1.44`，并补齐 APK 附件与仓库内更新清单。
@@ -38,8 +38,8 @@
 
 ## 三、GitHub 仓库同步
 
-- Release `v0.1.44`：标题、正文、APK 附件均更新为 0.1.44（原为 ID 497887693，错挂 tag `v0.1.39`、标题 0.1.34、无附件）。
-- `release/latest.json`：version 0.1.44 / tag v0.1.44 / version_code 144 / md5 / size / parts / notes 全部指向 0.1.44。
+- Release `v0.1.44`：标题、正文、APK 附件均更新为 0.1.44（原为 ID 497887693，错挂 tag `v0.1.39`、标题 0.1.34、无附件）；附件名 `XunGuangDesk-0.1.44.apk`。
+- `release/latest.json`：version 0.1.44 / tag v0.1.44 / version_code 144 / md5 / size / url / parts / notes 全部指向 0.1.44。
 - `release/0.1.44/RELEASE_NOTES-0.1.44.md`：本文件。
 - `README.md` 同步为 0.1.44。
 - Gitee（`gitee.com/xuribx/xgzm`）本轮**未改动**，仍停留在 v0.1.34；本仓库只放发行说明、更新清单与 APK 分片，不上传源码 ZIP。
