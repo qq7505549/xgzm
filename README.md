@@ -7,7 +7,7 @@
 - **0.1.44**（versionCode 144，2026-12-26）
 - 更新清单：`release/latest.json`
 - 更新说明：`release/0.1.44/RELEASE_NOTES-0.1.44.md`
-- APK：`巡光桌面-0.1.44.apk`（1,091,203 字节，MD5 `6DA32EA32A2870CB8C6C49C49BFE27DB`）——见 GitHub Release `v0.1.44` 的 APK 附件
+- APK：本地文件名 `巡光桌面-0.1.44.apk`（1,091,203 字节，MD5 `6DA32EA32A2870CB8C6C49C49BFE27DB`）；GitHub Release `v0.1.44` 附件名 `XunGuangDesk-0.1.44.apk`（同一文件）
 - APK 分片：`release/0.1.44/apk.part01.b64 … apk.part08.b64`（base64 分片，按序拼接解码后与 APK 字节一致）
 
 ## App 内 GitHub 更新入口
