@@ -9,7 +9,7 @@
   "size": 1091203,
   "md5": "6DA32EA32A2870CB8C6C49C49BFE27DB",
   "notes": "GitHub 更新源改走 api.github.com：合并仓库清单 md5 与分片，GitHub 频道优先按分片下载、失败回退 Release 附件直链，国内网络也能在 App 内完成 GitHub 更新；拾音灯贴边亮芯同色系加深不再发白，保留紫粉柔光；拾音灯悬浮层保持点击穿透，音乐卡距左 5dp / 地图卡距右 5dp 及拖动布局持久化不变。累计包含 0.1.43 拾音灯按「拾音氛围灯」App 形态重做（连续柔光 / 幻彩流动 / LED 分段与全套设置项）。",
-  "url": "https://github.com/qq7505549/xgzm/releases/download/v0.1.44/%E5%B7%A1%E5%85%89%E6%A1%8C%E9%9D%A2-0.1.44.apk",
+  "url": "https://github.com/qq7505549/xgzm/releases/download/v0.1.44/XunGuangDesk-0.1.44.apk",
   "release_url": "https://github.com/qq7505549/xgzm/releases/tag/v0.1.44",
   "notes_url": "https://github.com/qq7505549/xgzm/blob/main/release/0.1.44/RELEASE_NOTES-0.1.44.md",
   "parts": [
@@ -22,5 +22,5 @@
     "release/0.1.44/apk.part07.b64",
     "release/0.1.44/apk.part08.b64"
   ],
-  "asset_status": "GitHub Release v0.1.44 附 APK 附件；另提供 release/0.1.44/apk.part01~08.b64 分片（经 api.github.com contents raw 下载，按序拼接解码后与 APK 附件字节一致）"
+  "asset_status": "GitHub Release v0.1.44 附 APK 附件 XunGuangDesk-0.1.44.apk（1,091,203 字节，与本地 巡光桌面-0.1.44.apk 同一文件）；另提供 release/0.1.44/apk.part01~08.b64 分片（经 api.github.com contents raw 下载，按序拼接解码后与 APK 附件字节一致）"
 }
