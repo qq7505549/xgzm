@@ -19,4 +19,4 @@
 ## 说明
 
 - 本仓库只放发行说明、更新清单与 APK 分片；完整源码仅本地保留，不上传源码 ZIP。
-- 同版本另一端为 Gitee：`gitee.com/xuribx/xgzm`（本轮未同步，Gitee 仍为 v0.1.34）。
+- 同版本另一端为 Gitee：`gitee.com/xuribx/xgzm`（已同步 v0.1.44，附件仅 APK 与更新说明，不含源码 ZIP）。
